@@ -1,18 +1,97 @@
-# React + Vite
+# EventHub-Frontend
+EventHub is a frontend event management platform that allows users to explore events, view event details, and navigate through user and admin dashboards with a clean and interactive interface.
+# EventHub – Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+EventHub is a frontend event management platform designed to provide users with a simple and interactive interface to explore events and view event details.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Home page with event-related content
+- Event details page
+- User login and registration pages
+- User dashboard
+- Admin dashboard
+- Navigation bar
+- Responsive user interface
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Tailwind CSS
+- Vite
 
-Note: This will impact Vite dev & build performances.
+## Project Structure
 
-## Expanding the ESLint configuration
+```text
+client/
+├── public/
+├── src/
+│   ├── components/
+│   │   └── Navbar.jsx
+│   ├── context/
+│   │   └── AuthContext.jsx
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── EventDetail.jsx
+│   │   ├── Login.jsx
+│   │   ├── Register.jsx
+│   │   ├── UserDashboard.jsx
+│   │   ├── AdminDashboard.jsx
+│   │   ├── PaymentSuccess.jsx
+│   │   └── PaymentFailed.jsx
+│   ├── utils/
+│   │   └── axios.js
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+├── index.html
+├── package.json
+└── vite.config.js
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Installation and Setup
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/rutuja-gore/EventHub-Frontend.git
+```
+
+2. Navigate to the project folder:
+
+```bash
+cd EventHub-Frontend
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+5. Open the local URL displayed in your terminal.
+
+## Build for Production
+
+```bash
+npm run build
+```
+
+The production-ready files will be generated inside the `dist` folder.
+
+## Project Type
+
+Frontend-only project.
+
+## Author
+
+Rutuja Gore
